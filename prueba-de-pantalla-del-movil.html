@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prueba de Pantalla del Móvil - Píxeles Muertos, Colores y Táctil (Gratis)</title>
+<meta name="description" content="Prueba de pantalla del móvil gratis: comprueba píxeles muertos, píxeles atascados, colores, brillo, táctil y frecuencia de actualización. 57 pruebas de pantalla en tu navegador, sin app ni descarga.">
+<meta name="google-site-verification" content="_-BRUVU3ety-sxMiKPLYXIAc3S__Jb0sioMftiq5Fuo" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZN1ZHYV9C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2ZN1ZHYV9C');
+</script>
+<meta name="keywords" content="prueba de pantalla del móvil, prueba de pantalla, test de pantalla, prueba de píxeles muertos, píxel atascado, prueba táctil, prueba de color, prueba de brillo, comprobar pantalla móvil">
+<link rel="canonical" href="https://phonescreentest.github.io/prueba-de-pantalla-del-movil.html">
+<link rel="alternate" hreflang="es" href="https://phonescreentest.github.io/prueba-de-pantalla-del-movil.html">
+<link rel="alternate" hreflang="pt" href="https://phonescreentest.github.io/teste-de-ecra-do-telemovel.html">
+<link rel="alternate" hreflang="de" href="https://phonescreentest.github.io/handy-bildschirmtest.html">
+<link rel="alternate" hreflang="x-default" href="https://phonescreentest.github.io/">
+<meta property="og:title" content="Prueba de Pantalla del Móvil - Píxeles Muertos, Colores y Táctil (Gratis)">
+<meta property="og:description" content="57 pruebas de pantalla gratis en tu navegador: píxeles muertos, colores, brillo, táctil y frecuencia de actualización. Sin app, sin registro.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://phonescreentest.github.io/prueba-de-pantalla-del-movil.html">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="screen-test-assets/style.css">
+<!-- Google Search Console verification + Google Analytics: to be added after upload (own property, separate from the other sites). -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖥️</text></svg>">
+<style>
+:root{--bg:#f0fdfa;--panel:#fff;--panel2:#ccfbf1;--line:#99f6e4;--text:#0f2b2b;--muted:#475569;--accent:#0d9488;--accent2:#0891b2;--accent-dark:#0f766e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px}
+.logo{font-size:22px;font-weight:800;color:var(--text);display:flex;align-items:center;gap:8px}
+.logo:hover{text-decoration:none}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:18px}
+.logo b{color:var(--accent);font-weight:800}
+nav.main{display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{color:var(--text);font-weight:600;padding:8px 12px;border-radius:8px}
+nav.main a:hover,nav.main a.active{background:var(--panel2);color:var(--accent-dark);text-decoration:none}
+.menu-btn{display:none}
+.nav-drop{position:relative}
+.nav-drop-btn{font-family:inherit;font-size:16px;font-weight:600;color:var(--text);background:none;border:0;padding:8px 12px;border-radius:8px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.nav-drop-btn:hover,.nav-drop-btn.active{background:var(--panel2);color:var(--accent-dark)}
+.nav-drop-btn .caret{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:5px solid currentColor;transition:transform .2s}
+.nav-drop.open .nav-drop-btn .caret{transform:rotate(180deg)}
+.nav-drop-menu{display:none;position:absolute;top:calc(100% + 6px);left:0;min-width:230px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(13,148,136,.15);padding:6px;z-index:20}
+.nav-drop.open .nav-drop-menu{display:block}
+.nav-drop-menu a{display:block;padding:10px 12px;border-radius:8px;color:var(--text);font-weight:600}
+.nav-drop-menu a:hover,.nav-drop-menu a.active{background:var(--panel2);color:var(--accent-dark);text-decoration:none}
+.page-hero{text-align:center;padding:40px 20px 6px}
+.page-hero h1{font-size:46px;line-height:1.15;margin:0 0 10px;color:var(--accent-dark)}
+.page-hero p.lede{font-size:18px;color:var(--muted);max-width:660px;margin:0 auto 22px}
+footer.site{border-top:1px solid var(--line);background:#fff;padding:26px 0;margin-top:20px}
+footer.site .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+footer.site nav{display:flex;gap:16px;flex-wrap:wrap}
+footer.site nav a{color:var(--muted)}
+/* Top actions: Iniciar prueba de pantalla + Elegir pruebas individuales (own classes, no clash with plugin .btn) */
+.pst-top-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:0 auto 8px}
+.pst-start{border:0;cursor:pointer;padding:15px 30px;border-radius:999px;font-size:18px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));font-family:inherit}
+.pst-start:hover{opacity:.92}
+.pst-select{border:2px solid var(--accent);background:#fff;color:var(--accent-dark);cursor:pointer;padding:13px 26px;border-radius:999px;font-size:17px;font-weight:700;font-family:inherit}
+.pst-select:hover{background:var(--panel2)}
+.pst-top-note{text-align:center;color:var(--muted);font-size:15px;margin:6px 0 0}
+/* All-tests list below the tool (own .pst- classes; plugin .card/.btn untouched) */
+.pst-all{max-width:920px;margin:0 auto;padding:30px 20px 10px}
+.pst-all h2{font-size:28px;margin:0 0 8px;color:var(--text)}
+.pst-all-intro{color:var(--muted);font-size:16px;line-height:1.6;margin:0 0 10px}
+.pst-all h3{font-size:21px;margin:26px 0 10px;color:var(--accent-dark)}
+.pst-test-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.pst-test-btn{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;font-family:inherit}
+.pst-test-btn:hover{border-color:var(--accent);box-shadow:0 6px 18px rgba(13,148,136,.14)}
+.pst-test-name{display:block;font-size:16px;font-weight:800;color:var(--text)}
+.pst-test-desc{display:block;font-size:14px;line-height:1.5;color:var(--muted);margin:5px 0 10px}
+.pst-test-run{display:inline-block;font-size:14px;font-weight:800;color:var(--accent)}
+.pst-test-group{background:linear-gradient(135deg,#f0fdfa,#ecfeff);border-color:var(--accent)}
+/* SEO content under the tool (own classes, no clash with the tool stylesheet) */
+.st-info{max-width:760px;margin:0 auto;padding:26px 20px 10px}
+.st-info h2{font-size:26px;margin:0 0 8px;color:#0f2b2b}
+.st-info p,.st-info li{color:#475569;font-size:16px;line-height:1.6}
+.st-info ul,.st-info ol{margin:8px 0 18px;padding-left:22px}
+.st-info details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.st-info summary{font-weight:700;cursor:pointer;font-size:16px;color:#0f2b2b}
+.st-info details p{margin:8px 0 0}
+@media (max-width:820px){
+  .page-hero h1{font-size:34px}
+  .nav-drop{width:100%}
+  .nav-drop-btn{width:100%;justify-content:space-between}
+  .nav-drop-menu{position:static;box-shadow:none;border:0;border-radius:0;background:transparent;padding:2px 0 2px 14px;min-width:0}
+  .nav-drop-menu a{padding:10px 12px}
+  header.site .wrap{position:relative}
+  .menu-btn{display:flex;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;padding:9px;background:none;border:0;cursor:pointer}
+  .menu-btn span{display:block;height:3px;background:var(--text);border-radius:2px;transition:transform .2s,opacity .2s}
+  .menu-btn.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .menu-btn.open span:nth-child(2){opacity:0}
+  .menu-btn.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  nav.main{display:none}
+  nav.main.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:10px 20px 14px;gap:2px}
+  nav.main.open a{padding:10px 12px}
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="https://phonescreentest.github.io/"><span class="mark">🖥️</span>Phone<b> Screen Test</b></a>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main">
+      <a href="https://phonescreentest.github.io/" class="active">Inicio</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Herramientas <span class="caret" aria-hidden="true"></span></button>
+        <div class="nav-drop-menu">
+          <a href="https://phonescreentest.github.io/">Prueba de pantalla</a>
+        </div>
+      </div>
+
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Idioma <span class="caret" aria-hidden="true"></span></button>
+        <div class="nav-drop-menu">
+            <a href="https://phonescreentest.github.io/">English</a>
+            <a href="https://phonescreentest.github.io/prueba-de-pantalla-del-movil.html" class="active">Español</a>
+            <a href="https://phonescreentest.github.io/teste-de-ecra-do-telemovel.html">Português</a>
+            <a href="https://phonescreentest.github.io/handy-bildschirmtest.html">Deutsch</a>
+        </div>
+      </div>
+      <a href="about.html">Nosotros</a>
+      <a href="contact.html">Contacto</a>
+      <a href="privacy-policy.html">Privacidad</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="page-hero">
+    <h1>Prueba de Pantalla del Móvil</h1>
+    <p class="lede">Comprueba la pantalla de tu móvil en un minuto: píxeles muertos, píxeles atascados, colores, brillo, táctil y frecuencia de actualización. Gratis, funciona por completo en tu navegador, sin app y sin registro.</p>
+  </div>
+
+  <div class="pst-top-actions">
+    <button type="button" class="pst-start" data-stt-start>&#9654; Iniciar prueba de pantalla</button>
+    <button type="button" class="pst-select" id="pstSelectBtn">Elegir pruebas individuales</button>
+  </div>
+  <p class="pst-top-note">«Iniciar» ejecuta la revisión guiada completa. O elige una sola prueba de la lista de abajo.</p>
+
+  <!-- Screen Test tool (standalone build of the Screen Test Tool plugin:
+       its own markup, stylesheet and script; WordPress/PHP not needed) -->
+  <div class="screen-test-tool-wrapper">
+<div id="screen-test-app" style="visibility:hidden">
+
+  <!-- ============ CATEGORY QUICK-START SCREEN ============ -->
+  <div id="category-screen">
+    <div class="page-wrap">
+      <header class="hero">
+        <span class="eyebrow">
+          <svg width="14" height="14" style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          Diagnóstico de pantalla y táctil
+        </span>
+      </header>
+
+      <div class="card" id="screen-test-cards">
+        <div class="card-header">
+          <h2>Elige una prueba rápida</h2>
+          <p>Toca una tarjeta para ir directo a ese grupo de pruebas.</p>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+
+      <div class="individual-tests-link-wrap" style="text-align:center;margin-top:20px;">
+        <button class="link-btn" id="show-individual-tests-link">O elige pruebas individuales →</button>
+      </div>
+
+      <footer class="tiny-note">La prueba de pantalla se ejecuta por completo en tu navegador. Los resultados se basan en la inspección visual y no son un diagnóstico profesional de hardware.</footer>
+    </div>
+  </div>
+
+  <!-- ============ SELECTION SCREEN (advanced / individual tests) ============ -->
+  <div id="selection-screen" class="hidden">
+    <div class="page-wrap">
+      <div style="margin-bottom:10px;">
+        <button class="link-btn" id="back-to-quickstart-link">← Volver al inicio rápido</button>
+      </div>
+      <header class="hero">
+        <span class="eyebrow">
+          <svg width="14" height="14" style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          Diagnóstico de pantalla y táctil
+        </span>
+      </header>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Elige las pruebas que quieres realizar</h2>
+          <p>Toca una prueba para seleccionarla, o el icono de información para ver qué comprueba.</p>
+        </div>
+        <div class="categories" id="categories-container"></div>
+
+        <div class="control-bar">
+          <div class="bulk-actions">
+            <button class="link-btn" id="select-all-btn">Seleccionar todo</button>
+            <button class="link-btn" id="select-none-btn">No seleccionar nada</button>
+            <span class="count-pill" id="count-pill"><b>0</b> pruebas seleccionadas</span>
+          </div>
+          <div class="action-btns">
+            <button class="btn btn-ghost" id="setup-guide-btn">Ver guía de preparación</button>
+            <button class="btn btn-primary" id="start-test-btn" disabled>Iniciar prueba</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="tiny-note">La prueba de pantalla se ejecuta por completo en tu navegador. Los resultados se basan en la inspección visual y no son un diagnóstico profesional de hardware.</footer>
+    </div>
+  </div>
+
+  <!-- ============ TEST RUNNER ============ -->
+  <div id="test-runner" class="hidden">
+    <div id="runner-topbar">
+      <span class="topbar-chip" id="progress-chip">Prueba 1 de 1<span class="test-title" id="runner-test-name"></span></span>
+    </div>
+    <div id="test-stage" role="region" aria-label="Zona de visualización de pruebas"></div>
+    <button id="stt-v102-runner-controls-toggle" type="button" aria-label="Ocultar navegación de pruebas" aria-expanded="true" title="Ocultar navegación de pruebas">
+      <svg class="stt-v102-toggle-arrow stt-v102-toggle-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      <svg class="stt-v102-toggle-arrow stt-v102-toggle-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg>
+    </button>
+    <div id="runner-bottombar">
+      <button class="rbtn" id="btn-prev" aria-label="Prueba anterior">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        Anterior
+      </button>
+      <button class="rbtn bad" id="btn-problem">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
+        Problema detectado
+      </button>
+      <button class="rbtn good" id="btn-good">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        Se ve bien
+      </button>
+      <button class="rbtn" id="btn-skip">Saltar</button>
+      <button class="rbtn" id="btn-next" aria-label="Prueba siguiente">
+        Siguiente
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+
+    <!-- Inside the fullscreen element so the confirmation remains visible. -->
+    <div class="modal-overlay hidden" id="exit-modal-overlay">
+      <div class="modal" style="max-width:380px;" role="dialog" aria-modal="true" aria-labelledby="exit-modal-title">
+        <h3 id="exit-modal-title">¿Salir de esta prueba?</h3>
+        <p>Perderás el progreso de las pruebas restantes. Los resultados completados hasta ahora no se guardarán.</p>
+        <div class="modal-actions">
+          <button class="btn" id="exit-cancel-btn">Seguir probando</button>
+          <button class="btn btn-danger" id="exit-confirm-btn">Salir</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ RESULTS SCREEN ============ -->
+  <div id="results-screen" class="hidden">
+    <div class="page-wrap">
+      <header class="hero">
+        <span class="eyebrow">
+          <svg width="14" height="14" style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+          Prueba de pantalla completada
+        </span>
+        <h2 style="font-size:clamp(30px,5vw,42px);">Tus resultados</h2>
+        <p>Así se comportó tu pantalla en las pruebas que realizaste.</p>
+      </header>
+      <div class="card">
+        <div class="results-summary" id="results-summary"></div>
+        <div class="result-list" id="results-list"></div>
+        <div class="control-bar" style="justify-content:center;">
+          <div class="action-btns">
+            <button class="btn" id="test-again-btn">Repetir prueba</button>
+            <button class="btn" id="run-failed-btn">Repetir pruebas fallidas</button>
+            <button class="btn btn-primary" id="new-test-btn">Iniciar nueva prueba</button>
+            <button class="btn stt-results-close" id="results-close-btn">Cerrar</button>
+          </div>
+        </div>
+      </div>
+      <footer class="tiny-note">Tus resultados se basan en las pruebas que realizaste y no son un diagnóstico profesional de hardware.</footer>
+    </div>
+  </div>
+
+  <!-- Info modal -->
+  <div class="modal-overlay hidden" id="info-modal-overlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+      <span class="cat-tag" id="info-modal-cat"></span>
+      <h3 id="info-modal-title"></h3>
+      <p id="info-modal-desc"></p>
+      <div class="modal-actions">
+        <button class="btn" id="info-modal-close">Cerrar</button>
+        <button class="btn btn-primary" id="info-modal-select">Seleccionar esta prueba</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Setup guide modal -->
+  <div class="modal-overlay hidden" id="guide-modal-overlay">
+    <div class="modal" style="max-width:480px;" role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">
+      <h3 id="guide-modal-title">Antes de empezar</h3>
+      <ol class="guide-list">
+        <li><span class="num">1</span> Limpia la pantalla para que las manchas no se confundan con píxeles muertos o zonas nubladas.</li>
+        <li><span class="num">2</span> Oscurece la habitación para las pruebas de fuga de luz, luz trasera y niveles de negro: se ven mejor a oscuras.</li>
+        <li><span class="num">3</span> Usa la iluminación normal de la habitación para las pruebas de color, brillo y uniformidad.</li>
+        <li><span class="num">4</span> Para las pruebas táctiles, usa un dedo o un lápiz y cubre toda la pantalla, incluidos los bordes y las esquinas.</li>
+        <li><span class="num">5</span> El modo de pantalla completa da los resultados más precisos: acéptalo si tu navegador te lo pide.</li>
+        <li><span class="num">6</span> Las lecturas de movimiento y frecuencia de actualización son aproximadas, medidas por el navegador: no son especificaciones exactas del hardware.</li>
+      </ol>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="guide-modal-close">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+  </div>
+
+<section class="pst-all" id="all-tests">
+<h2>Todas las pruebas de pantalla</h2>
+<p class="pst-all-intro">Cada prueba de abajo funciona por separado: toca cualquier prueba para iniciar solo esa, a pantalla completa. Hay 56 pruebas individuales, además de la Prueba de color sólido, que recorre el blanco, negro, rojo, verde, azul y gris en una sola pasada.</p>
+<h3>Píxeles y pantalla</h3>
+<div class="pst-test-grid">
+<button type="button" class="pst-test-btn pst-test-group" data-group-label="Prueba de color sólido"><span class="pst-test-name">Prueba de color sólido</span><span class="pst-test-desc">Una pasada por los seis colores sólidos — blanco, negro, rojo, verde, azul, gris — para detectar píxeles muertos o atascados.</span><span class="pst-test-run">Ejecutar los 6 colores →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="test-pattern"><span class="pst-test-name">Patrón de prueba</span><span class="pst-test-desc">Recorre barras de color, pasos de gris y una rejilla de píxeles en una sola pasada: un primer vistazo rápido a tu panel antes de hacer pruebas individuales.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="dead-pixel"><span class="pst-test-name">Prueba de píxeles muertos</span><span class="pst-test-desc">Muestra colores sólidos de borde a borde para que puedas buscar píxeles que se quedan en negro o no muestran ningún color: señal de un píxel muerto.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="stuck-pixel"><span class="pst-test-name">Prueba de píxeles atascados</span><span class="pst-test-desc">Muestra los mismos colores puros que la prueba de píxeles muertos. Busca un píxel que se quede encendido en un color (a menudo rojo, verde o azul) pase lo que pase en pantalla: eso es un píxel atascado, no uno muerto.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="sub-pixel"><span class="pst-test-name">Prueba de subpíxeles</span><span class="pst-test-desc">Amplía finas rayas repetidas de color rojo, verde y azul para que puedas inspeccionar subpíxeles individuales en busca de decoloración o daños.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="pixel-grid"><span class="pst-test-name">Rejilla de píxeles</span><span class="pst-test-desc">Muestra una rejilla de un píxel de alto contraste en toda la pantalla, útil para detectar problemas de alineación, escala o uniformidad del panel.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="black-screen"><span class="pst-test-name">Pantalla negra</span><span class="pst-test-desc">Llena la pantalla de negro puro (#000000): la forma clásica de comprobar la fuga de luz trasera, la salida de luz y los subpíxeles atascados.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="red-screen"><span class="pst-test-name">Pantalla roja</span><span class="pst-test-desc">Llena la pantalla de rojo puro (#FF0000) para ayudar a revelar píxeles muertos o atascados y problemas del subpíxel rojo.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="green-screen"><span class="pst-test-name">Pantalla verde</span><span class="pst-test-desc">Llena la pantalla de verde puro (#00FF00), el color al que el ojo humano es más sensible, con lo que los defectos de píxeles se ven más fácilmente.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="blue-screen"><span class="pst-test-name">Pantalla azul</span><span class="pst-test-desc">Llena la pantalla de azul puro (#0000FF) para ayudar a revelar píxeles muertos o atascados y problemas del subpíxel azul.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="gray-screen"><span class="pst-test-name">Pantalla gris</span><span class="pst-test-desc">Recorre varios niveles de gris plano. El gris hace que el tinte desigual, los píxeles sucios y las manchas del panel sean mucho más visibles que el blanco o el negro por sí solos.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+</div>
+<h3>Color</h3>
+<div class="pst-test-grid">
+<button type="button" class="pst-test-btn" data-test-id="color-test"><span class="pst-test-name">Prueba de color</span><span class="pst-test-desc">Muestra una cuadrícula completa de tonos saturados de todo el espectro para que puedas comprobar dominantes de color, píxeles muertos de un color concreto o un tinte general del panel.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="color-distances"><span class="pst-test-name">Distancias de color</span><span class="pst-test-desc">Coloca colores muy parecidos y con diferencias sutiles uno junto al otro. Si las muestras vecinas se ven idénticas, es posible que tu pantalla tenga problemas con la separación fina de colores.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="color-accuracy"><span class="pst-test-name">Precisión de color</span><span class="pst-test-desc">Muestra colores de referencia conocidos — tono de piel, azul cielo, verde hierba, blanco cálido — para que puedas juzgar si los colores se ven naturales o desviados.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="gradients"><span class="pst-test-name">Degradados</span><span class="pst-test-desc">Muestra degradados suaves de negro a blanco y de rojo, verde y azul. Toca para cambiar. Busca transiciones suaves en lugar de pasos visibles o cambios de color.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="gradient-banding"><span class="pst-test-name">Bandas de degradado</span><span class="pst-test-desc">Un degradado de grises lento y amplio diseñado para mostrar el banding: rayas visibles donde debería haber una transición suave, a menudo por una profundidad de color limitada o un mal escalado.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="contrast-test"><span class="pst-test-name">Prueba de contraste</span><span class="pst-test-desc">Muestra bloques contiguos en blanco y negro de distintos tamaños para que puedas juzgar con qué nitidez separa tu pantalla los tonos más oscuros y los más brillantes.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="gamma-test"><span class="pst-test-name">Prueba de gamma</span><span class="pst-test-desc">Muestra zonas rayadas junto a zonas de referencia de gris plano con valores de gamma habituales. La zona en la que las rayas se funden visualmente con el gris plano a una distancia normal indica el gamma de tu pantalla.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="color-saturation"><span class="pst-test-name">Prueba de saturación de color</span><span class="pst-test-desc">Muestra los mismos tonos con niveles crecientes de saturación, de apagado a totalmente saturado, para ayudarte a juzgar la viveza del color y cualquier recorte con saturación alta.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+</div>
+<h3>Brillo y uniformidad</h3>
+<div class="pst-test-grid">
+<button type="button" class="pst-test-btn" data-test-id="brightness-test"><span class="pst-test-name">Prueba de brillo</span><span class="pst-test-desc">Muestra una fila de pasos de gris desde casi negro hasta casi blanco para que compruebes que cada nivel de brillo se distingue de sus vecinos.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="brightness-uniformity"><span class="pst-test-name">Uniformidad de brillo</span><span class="pst-test-desc">Llena la pantalla de blanco plano y superpone una rejilla tenue para que puedas comparar el brillo en esquinas, bordes y centro y detectar una retroiluminación desigual.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="screen-uniformity"><span class="pst-test-name">Uniformidad de pantalla</span><span class="pst-test-desc">Recorre rellenos de gris, blanco y negro a pantalla completa para ayudarte a detectar zonas irregulares o con parches en todo el panel.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="gray-uniformity"><span class="pst-test-name">Uniformidad de gris</span><span class="pst-test-desc">Un relleno plano de gris medio: el tono que revela con más facilidad tintes, manchas o desigualdades del panel que el blanco o el negro puros pueden ocultar.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="backlight-bleed"><span class="pst-test-name">Prueba de fuga de luz trasera</span><span class="pst-test-desc">Llena la pantalla de negro puro. En una habitación oscura, busca zonas brillantes cerca de los bordes o las esquinas: señal de fuga de luz trasera en paneles LCD.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="light-leakage"><span class="pst-test-name">Prueba de fuga de luz</span><span class="pst-test-desc">Similar a la prueba de fuga de luz trasera: una pantalla totalmente negra para inspeccionar la luz que se escapa alrededor del marco o los bordes del panel en una habitación oscura.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="clouding-test"><span class="pst-test-name">Prueba de nubosidad</span><span class="pst-test-desc">Muestra rellenos de gris oscuro en una habitación con poca luz, ayudando a revelar la «nubosidad»: zonas suaves y desiguales en forma de nube de luz trasera que se filtra en escenas oscuras.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+</div>
+<h3>Táctil</h3>
+<div class="pst-test-grid">
+<button type="button" class="pst-test-btn" data-test-id="touch-coverage"><span class="pst-test-name">Prueba de cobertura táctil</span><span class="pst-test-desc">Desliza el dedo sin parar por toda la rejilla: cada celda por la que pasa se vuelve verde. Cualquier celda que quede oscura tras un recorrido completo puede ser una zona táctil muerta. Toca Restablecer para intentarlo de nuevo.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="touch-test"><span class="pst-test-name">Prueba táctil</span><span class="pst-test-desc">Toca cualquier punto de la pantalla. Cada toque deja una marca para que puedas confirmar que la capa táctil registra la entrada en toda la superficie.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="multi-touch"><span class="pst-test-name">Prueba multitáctil</span><span class="pst-test-desc">Coloca varios dedos en la pantalla a la vez. Cada punto táctil detectado lleva una etiqueta (Dedo 1, Dedo 2…) para que puedas verificar el seguimiento multitáctil simultáneo.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="touch-accuracy"><span class="pst-test-name">Prueba de precisión táctil</span><span class="pst-test-desc">Toca el centro de cada objetivo con la mayor precisión posible. Un desplazamiento constante entre donde tocas y donde se registra sugiere un problema de calibración táctil.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="touch-sensitivity"><span class="pst-test-name">Prueba de sensibilidad táctil</span><span class="pst-test-desc">Prueba toques suaves y firmes en toda la pantalla. Anota las zonas que necesiten más presión para registrarse: los navegadores no pueden medir la presión directamente, así que esto es una comparación manual.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="touch-grid"><span class="pst-test-name">Prueba de rejilla táctil</span><span class="pst-test-desc">Toca cada celda de la rejilla para encontrar zonas táctiles que no respondan. Las celdas probadas se vuelven verdes, y se muestran las coordenadas y el tiempo de respuesta de cada toque.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="touch-line"><span class="pst-test-name">Prueba de línea táctil</span><span class="pst-test-desc">Arrastra el dedo sin parar por toda la pantalla. Los huecos o saltos en la línea dibujada pueden revelar zonas donde el seguimiento táctil falla.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="edge-touch"><span class="pst-test-name">Prueba de bordes táctiles</span><span class="pst-test-desc">Toca las zonas finas que recorren cada borde de la pantalla: los bordes son el lugar más habitual donde los digitalizadores táctiles pierden precisión.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="corner-touch"><span class="pst-test-name">Prueba de esquinas táctiles</span><span class="pst-test-desc">Toca cada una de las cuatro zonas de las esquinas. Las esquinas son especialmente propensas a una menor sensibilidad táctil o a zonas muertas en algunos dispositivos.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="dead-touch-zone"><span class="pst-test-name">Prueba de zonas táctiles muertas</span><span class="pst-test-desc">Una rejilla táctil más fina que cubre toda la pantalla. Cualquier celda que siga sin probarse después de intentar tocarla puede ser una zona táctil muerta.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="ghost-touch"><span class="pst-test-name">Prueba de toques fantasma</span><span class="pst-test-desc">Deja el dispositivo apoyado y no toques la pantalla. Esto observa si se registran eventos táctiles por sí solos: una posible señal de toques fantasma. Un navegador solo puede observar y registrar esto; no puede diagnosticar la causa del hardware.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="touch-latency"><span class="pst-test-name">Prueba de latencia táctil</span><span class="pst-test-desc">Toca el objetivo varias veces. Esto mide el tiempo entre tu evento de toque y el siguiente fotograma renderizado: una cifra aproximada a nivel de navegador, no una medición de latencia del hardware.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+</div>
+<h3>Movimiento y frecuencia</h3>
+<div class="pst-test-grid">
+<button type="button" class="pst-test-btn" data-test-id="refresh-rate"><span class="pst-test-name">Prueba de frecuencia de actualización</span><span class="pst-test-desc">Ejecuta una animación fluida y mide los fotogramas renderizados por segundo con la temporización propia del navegador. Es una estimación aproximada por software, no una lectura exacta de Hz del hardware.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="motion-test"><span class="pst-test-name">Prueba de movimiento</span><span class="pst-test-desc">Mueve un objeto de alto contraste con suavidad por la pantalla para que puedas juzgar visualmente la fluidez del movimiento en tu pantalla.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="ghosting-test"><span class="pst-test-name">Prueba de ghosting</span><span class="pst-test-desc">Mueve una forma de bordes nítidos rápidamente por un fondo de contraste. Una sombra que va detrás puede indicar ghosting por la respuesta de los píxeles.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="motion-blur"><span class="pst-test-name">Prueba de desenfoque de movimiento</span><span class="pst-test-desc">Un patrón de movimiento rápido similar al de la prueba de ghosting, centrado en juzgar el desenfoque general durante el movimiento en lugar de un solo borde que se arrastra.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="frame-skipping"><span class="pst-test-name">Prueba de salto de fotogramas</span><span class="pst-test-desc">Muestra un patrón en movimiento con un contador de fotogramas por segundo medido en vivo, para que los tirones o los fotogramas perdidos sean visibles y queden cuantificados de forma aproximada.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="response-time"><span class="pst-test-name">Prueba de tiempo de respuesta</span><span class="pst-test-desc">Alterna un borde rápido en blanco y negro para que puedas inspeccionar visualmente si hay manchas o estelas asociadas a un tiempo de respuesta lento de los píxeles.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+</div>
+<h3>Calidad de imagen</h3>
+<div class="pst-test-grid">
+<button type="button" class="pst-test-btn" data-test-id="sharpness-test"><span class="pst-test-name">Prueba de nitidez</span><span class="pst-test-desc">Muestra un patrón radial en forma de estrella de líneas finas que convergen en el centro: una forma clásica de juzgar la nitidez y detectar el desenfoque por escalado.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="resolution-test"><span class="pst-test-name">Prueba de resolución</span><span class="pst-test-desc">Muestra un damero fino de 1 píxel junto con la resolución de pantalla y la proporción de píxeles que indica tu navegador, para ayudarte a confirmar que tu pantalla funciona en su resolución nativa.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="viewing-angle"><span class="pst-test-name">Prueba de ángulo de visión</span><span class="pst-test-desc">Muestra bandas de color de alto contraste. Mira la pantalla desde distintos ángulos — izquierda, derecha, arriba y abajo — y anota dónde cambian los colores o se apagan.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="moire-test"><span class="pst-test-name">Prueba de patrón muaré</span><span class="pst-test-desc">Muestra líneas diagonales finas y repetidas, que pueden revelar patrones de muaré por escalado o desajustes del paso del panel.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="checkerboard-test"><span class="pst-test-name">Prueba de tablero de ajedrez</span><span class="pst-test-desc">Un tablero de ajedrez alterno en blanco y negro, útil para detectar artefactos de escalado, píxeles desiguales o halos de enfoque.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="fine-lines-test"><span class="pst-test-name">Prueba de líneas finas</span><span class="pst-test-desc">Muestra conjuntos de líneas de 1, 2 y 3 píxeles en ambas orientaciones para que puedas juzgar con qué nitidez reproduce tu pantalla los detalles finos.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="text-sharpness"><span class="pst-test-name">Prueba de nitidez de texto</span><span class="pst-test-desc">Muestra texto de ejemplo en varios tamaños para que puedas comprobar si hay borrosidad, franjas o un mal renderizado de texto por subpíxel.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+</div>
+<h3>Salud de OLED y panel</h3>
+<div class="pst-test-grid">
+<button type="button" class="pst-test-btn" data-test-id="burn-in"><span class="pst-test-name">Prueba de quemado</span><span class="pst-test-desc">Recorre colores sólidos y patrones que pueden ayudar a revelar retención persistente de imagen o quemado, especialmente en paneles OLED.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="image-retention"><span class="pst-test-name">Prueba de retención de imagen</span><span class="pst-test-desc">Muestra un patrón estático de alto contraste brevemente y luego cambia a gris plano y blanco para que puedas inspeccionar visualmente si queda una imagen fantasma.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="oled-black-level"><span class="pst-test-name">Prueba de nivel de negro OLED</span><span class="pst-test-desc">Recorre tonos casi negros justo por encima del negro verdadero, útil en paneles OLED para detectar niveles de negro desiguales o un brillo tenue.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="oled-gray"><span class="pst-test-name">Prueba de gris OLED</span><span class="pst-test-desc">Recorre tonos de gris de oscuro a medio, un rango en el que los paneles OLED a veces pueden mostrar bandas o un ligero tinte de color.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+</div>
+<h3>Orientación</h3>
+<div class="pst-test-grid">
+<button type="button" class="pst-test-btn" data-test-id="screen-orientation"><span class="pst-test-name">Prueba de orientación de pantalla</span><span class="pst-test-desc">Lee la orientación actual de tu dispositivo (vertical u horizontal) con la API de orientación de pantalla del navegador y la muestra en vivo mientras giras.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+<button type="button" class="pst-test-btn" data-test-id="auto-rotate"><span class="pst-test-name">Prueba de rotación automática</span><span class="pst-test-desc">Gira tu dispositivo físico y observa si la orientación indicada se actualiza automáticamente: así confirmas que la rotación automática de tu dispositivo funciona.</span><span class="pst-test-run">Ejecutar prueba →</span></button>
+</div>
+</section>
+
+  <section class="st-info">
+    <h2>¿Qué es una prueba de pantalla del móvil?</h2>
+    <p>Una prueba de pantalla del móvil es una revisión visual rápida de tu display. Llena la pantalla con colores sólidos, patrones, degradados e imágenes en movimiento para que puedas detectar píxeles muertos, píxeles atascados, brillo desigual, fuga de luz trasera, problemas de color y zonas táctiles muertas con tus propios ojos, sin ningún equipo especial. Funciona en cualquier móvil, tableta, portátil o monitor.</p>
+
+    <h2>Cómo usar esta prueba de pantalla</h2>
+    <ol>
+      <li><strong>Inicia la prueba completa</strong> — toca «Iniciar prueba de pantalla» y las comprobaciones se ejecutan una tras otra a pantalla completa. Observa cada pantalla con atención y luego toca «Se ve bien», «Problema detectado» o «Saltar» para continuar.</li>
+      <li><strong>O elige una sola prueba</strong> — toca «Elegir pruebas individuales» para marcar solo las comprobaciones que quieras, o baja y toca cualquier prueba de la lista bajo la herramienta.</li>
+      <li><strong>Revisa toda la pantalla</strong> — mira también los bordes y las esquinas, no solo el centro. Los píxeles muertos y la fuga de luz trasera suelen esconderse en los bordes.</li>
+      <li><strong>Consulta tus resultados</strong> — al final verás un resumen de todo lo comprobado y podrás repetir solo las pruebas fallidas.</li>
+    </ol>
+
+    <h2>¿Qué comprueba?</h2>
+    <ul>
+      <li><strong>Píxeles y pantalla</strong> — píxeles muertos, píxeles atascados, subpíxeles, rejilla de píxeles y la Prueba de color sólido (blanco, negro, rojo, verde, azul y gris en una sola pasada).</li>
+      <li><strong>Color</strong> — barras de color, degradados y pasos de gris para la precisión del color y el banding.</li>
+      <li><strong>Brillo y uniformidad</strong> — fuga de luz trasera, nubosidad y brillo desigual, mejor en una habitación con poca luz.</li>
+      <li><strong>Táctil</strong> — objetivos, multitáctil y pruebas de dibujo que muestran las zonas muertas de tu pantalla táctil.</li>
+      <li><strong>Movimiento y frecuencia</strong> — patrones en movimiento y una lectura de frecuencia de actualización para la fluidez y el ghosting.</li>
+      <li><strong>Calidad de imagen, salud de OLED y panel, orientación</strong> — nitidez, claridad del texto, patrones de quemado y comprobaciones de rotación.</li>
+    </ul>
+
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Cuál es la diferencia entre un píxel muerto y un píxel atascado?</summary>
+    <p>Un píxel muerto se queda en negro con todos los colores: está apagado para siempre. Un píxel atascado se queda encendido en un color (a menudo rojo, verde o azul) pase lo que pase en pantalla. Esta prueba muestra colores sólidos para que puedas distinguirlos.</p></details>
+    <details><summary>¿Puede esta prueba dañar mi pantalla?</summary>
+    <p>No. La prueba solo muestra colores, patrones y movimiento. No cambia ningún ajuste ni exige a tu pantalla más de lo normal.</p></details>
+    <details><summary>¿Funciona la prueba táctil en un portátil?</summary>
+    <p>Las pruebas táctiles necesitan una pantalla táctil. En un portátil sin ella, usa las pruebas de pantalla, color, brillo y movimiento: esas funcionan en cualquier pantalla.</p></details>
+    <details><summary>¿Es exacta la lectura de frecuencia de actualización?</summary>
+    <p>Es una estimación medida por el navegador, no una especificación exacta del hardware. Basta para distinguir 60 Hz de 90 Hz o 120 Hz en el uso diario.</p></details>
+    <details><summary>¿Es gratis esta prueba de pantalla del móvil?</summary>
+    <p>Sí, totalmente gratis. Todas las pruebas se ejecutan en tu navegador sin límites y sin cuenta.</p></details>
+    <details><summary>¿Necesito instalar algo?</summary>
+    <p>No. Todo funciona en esta página en cualquier navegador moderno de móvil, tableta, portátil o escritorio. No se sube ni se guarda nada.</p></details>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 PhoneScreenTest — Herramienta gratuita de prueba de pantalla.</span>
+    <nav>
+      <a href="https://phonescreentest.github.io/">Inicio</a>
+      <a href="https://phonescreentest.github.io/">Prueba de pantalla</a>
+      <a href="about.html">Nosotros</a>
+      <a href="contact.html">Contacto</a>
+      <a href="privacy-policy.html">Privacidad</a>
+    </nav>
+  </div>
+</footer>
+<script>
+/* Header menu: hamburger toggle + Herramientas dropdown (same behaviour as our other sites). */
+(function () {
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.querySelector('nav.main');
+  if (menuBtn && mainNav) {
+    menuBtn.addEventListener('click', function () {
+      var open = mainNav.classList.toggle('open');
+      menuBtn.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        mainNav.classList.remove('open');
+        menuBtn.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+  var drop = document.querySelector('.nav-drop');
+  if (drop) {
+    var btn = drop.querySelector('.nav-drop-btn');
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = drop.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', function (e) {
+      if (!drop.contains(e.target)) {
+        drop.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+})();
+</script>
+<script src="pst-es.js"></script>
+<script src="screen-test-assets/app.js"></script>
+</body>
+</html>
